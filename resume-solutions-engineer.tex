@@ -1,0 +1,198 @@
+
+\documentclass[letterpaper,10pt]{article}
+
+% ---------- Packages ----------
+\usepackage[margin=0.48in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{tabularx}
+\usepackage{hyperref}
+\usepackage{xcolor}
+\usepackage{microtype}
+
+% ---------- Formatting ----------
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\tabcolsep}{0pt}
+\setlength{\parskip}{0pt}
+
+\definecolor{heading}{HTML}{1F2937}
+\definecolor{muted}{HTML}{4B5563}
+
+\hypersetup{
+    colorlinks=true,
+    urlcolor=heading,
+    linkcolor=heading
+}
+
+\titleformat{\section}
+  {\large\bfseries\color{heading}}
+  {}{0em}{}[\titlerule]
+
+\titlespacing*{\section}{0pt}{6pt}{3pt}
+
+\setlist[itemize]{
+    leftmargin=14pt,
+    itemsep=1pt,
+    topsep=1pt,
+    parsep=0pt,
+    partopsep=0pt
+}
+
+\newcommand{\resumeSubheading}[4]{
+    \begin{tabularx}{\textwidth}{X r}
+        \textbf{#1} & \textbf{#2} \\
+        \textit{\color{muted}#3} & \textit{\color{muted}#4}
+    \end{tabularx}
+    \vspace{-3pt}
+}
+
+\newcommand{\resumeBullet}[1]{
+    \item #1
+}
+
+% ---------- Document ----------
+\begin{document}
+
+% ---------- Header ----------
+\begin{center}
+    {\LARGE \textbf{David Larson}} \\[4pt]
+    San Diego, CA \quad $|$ \quad
+    \href{mailto:larson.david46@gmail.com}{larson.david46@gmail.com} \quad $|$ \quad
+    (301) 609-0012 \\[2pt]
+    \href{https://www.linkedin.com/in/larsondavid46}{LinkedIn} \quad $|$ \quad
+    \href{https://white-glacier-06b7d7f1e.1.azurestaticapps.net/}{Portfolio} \quad $|$ \quad
+    \href{https://github.com/dalarson}{GitHub}
+\end{center}
+
+\vspace{-7pt}
+
+% ---------- Summary ----------
+\section{Professional Summary}
+
+Customer-focused software engineer with 6+ years of experience
+building and supporting enterprise cloud applications and
+AI-powered products. Skilled at designing integrations across
+Azure, Microsoft Teams, Microsoft Entra ID, and clinical systems,
+diagnosing complex production issues, and partnering with
+engineering teams and stakeholders to deliver reliable solutions.
+Hands-on experience applying LLMs and agentic workflows to
+automate technical processes.
+
+% ---------- Experience ----------
+\section{Professional Experience}
+
+\resumeSubheading
+    {Microsoft}{Aug 2023 -- Present}
+    {Software Engineer}{Remote}
+
+\begin{itemize}
+
+    \resumeBullet{
+        Built core experiences for a greenfield healthcare AI
+        application, including conversational chat, integrated
+        telephony, and usage analytics. Integrated Azure OpenAI,
+        Microsoft Teams, and clinical systems to support
+        AI-assisted clinical workflows and documentation.
+    }
+
+    \resumeBullet{
+        Developed .NET APIs and Azure-backed services, including
+        embedded Power BI report configuration, bulk user imports
+        through Azure Service Bus, and authorization integration
+        between legacy systems and Microsoft Entra ID.
+    }
+
+    \resumeBullet{
+        Took ownership of LogAnalyzer, an internal production
+        diagnostics tool, following the departure of its original
+        architect. Maintained and enhanced the application,
+        implemented security and usability improvements, and
+        independently deployed a regional instance in Switzerland
+        to support a new Nuance Management Server environment.
+    }
+
+    \resumeBullet{
+        Participate in production on-call rotation, investigating
+        and resolving incidents, monitoring service health, and
+        coordinating with partner engineering teams.
+    }
+
+    \resumeBullet{
+        Independently designed and implemented an agentic performance
+        testing workflow using GitHub Copilot custom skills and
+        instructions. Integrated Azure Load Testing APIs, service
+        logs, and Cosmos DB metrics to automate test execution and
+        generate consolidated performance analysis reports through
+        natural language prompts.
+    }
+
+    \resumeBullet{
+        Integrated automated performance regression testing into
+        CI/CD pipelines using Azure Load Testing, establishing
+        performance baselines and deployment gates to identify
+        degradation before release.
+    }
+
+    \resumeBullet{
+        Designed persistent conversation management, including
+        thread organization and association with EHR-derived patient
+        lists, maintaining clinical context across LLM interactions.
+    }
+
+\end{itemize}
+
+\vspace{2pt}
+
+\resumeSubheading
+    {Nuance Communications}{Jun 2020 -- Aug 2023}
+    {Software Engineer}{Remote}
+
+\begin{itemize}
+
+    \resumeBullet{
+        Contributed to modernizing the Nuance administration portal,
+        migrating a legacy JavaScript application to TypeScript and
+        React.
+    }
+
+    \resumeBullet{
+        Developed a shared frontend component library and
+        interactive documentation adopted by adjacent engineering
+        teams to improve consistency and accelerate development.
+    }
+
+    \resumeBullet{
+        Improved engineering infrastructure across multiple
+        repositories through CI/CD automation, functional testing,
+        vulnerability scanning, and automated dependency
+        management.
+    }
+
+\end{itemize}
+
+% ---------- Skills ----------
+\section{Technical Skills}
+
+\textbf{Cloud \& Integration:} Azure, Azure OpenAI, Cosmos DB, App Service,
+Functions, Service Bus, Blob Storage, Communication Services, Microsoft Entra
+ID, Power BI, REST APIs \\
+\textbf{Languages:} C\#, TypeScript, JavaScript, Python, Java, Bash \\
+\textbf{Backend:} .NET, ASP.NET Core, Node.js \\
+\textbf{AI \& Automation:} Azure OpenAI, GitHub Copilot, AI Coding Agents,
+Agentic Workflows, LLM Tool Integration \\
+\textbf{Troubleshooting \& Quality:} Production Diagnostics, Log Analysis,
+Azure Load Testing, CI/CD, Jest, Playwright \\
+\textbf{Frontend:} React, Zustand, React Query, Fluent UI, Vite, Webpack
+
+% ---------- Education ----------
+\section{Education}
+
+\resumeSubheading
+    {Worcester Polytechnic Institute}{May 2020}
+    {Bachelor of Science in Computer Science, with Distinction}
+    {GPA: 3.34}
+
+\end{document}
