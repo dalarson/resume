@@ -2,7 +2,7 @@
 \documentclass[letterpaper,10pt]{article}
 
 % ---------- Packages ----------
-\usepackage[margin=0.48in]{geometry}
+\usepackage[letterpaper,margin=0.55in]{geometry}
 \usepackage[T1]{fontenc}
 \usepackage{lmodern}
 \usepackage{titlesec}
@@ -35,8 +35,8 @@
 
 \setlist[itemize]{
     leftmargin=14pt,
-    itemsep=1pt,
-    topsep=1pt,
+    itemsep=2pt,
+    topsep=2pt,
     parsep=0pt,
     partopsep=0pt
 }
@@ -46,7 +46,7 @@
         \textbf{#1} & \textbf{#2} \\
         \textit{\color{muted}#3} & \textit{\color{muted}#4}
     \end{tabularx}
-    \vspace{-3pt}
+    \vspace{-2pt}
 }
 
 \newcommand{\resumeBullet}[1]{
@@ -72,14 +72,15 @@
 % ---------- Summary ----------
 \section{Professional Summary}
 
-Customer-focused software engineer with 6+ years of experience
-building and supporting enterprise cloud applications and
-AI-powered products. Skilled at designing integrations across
-Azure, Microsoft Teams, Microsoft Entra ID, and clinical systems,
-diagnosing complex production issues, and partnering with
-engineering teams and stakeholders to deliver reliable solutions.
-Hands-on experience applying LLMs and agentic workflows to
-automate technical processes.
+Technical professional with 6+ years of experience at Microsoft
+and Nuance building enterprise cloud applications, integrations,
+and AI-powered products. Experienced in translating complex
+technical requirements into practical solutions, integrating
+Azure services and enterprise platforms, and diagnosing issues
+across distributed systems. Strong foundation in cloud
+architecture, APIs, and enterprise application development,
+with a focus on cross-functional problem-solving and delivering
+reliable technical outcomes.
 
 % ---------- Experience ----------
 \section{Professional Experience}
@@ -91,11 +92,26 @@ automate technical processes.
 \begin{itemize}
 
     \resumeBullet{
+        Contributed to Dragon Copilot's enterprise administration
+        platform as one of three primary engineers, delivering
+        capabilities that enable healthcare organizations to manage
+        users, licenses, permissions, organizational groups, and
+        EHR integrations.
+    }
+
+    \resumeBullet{
         Built core experiences for a greenfield healthcare AI
         application, including conversational chat, integrated
         telephony, and usage analytics. Integrated Azure OpenAI,
         Microsoft Teams, and clinical systems to support
         AI-assisted clinical workflows and documentation.
+    }
+
+    \resumeBullet{
+        Designed persistent conversation management, including
+        thread organization and association with EHR-derived
+        patient lists, maintaining relevant clinical context
+        across LLM interactions.
     }
 
     \resumeBullet{
@@ -106,40 +122,31 @@ automate technical processes.
     }
 
     \resumeBullet{
-        Took ownership of LogAnalyzer, an internal production
-        diagnostics tool, following the departure of its original
-        architect. Maintained and enhanced the application,
-        implemented security and usability improvements, and
-        independently deployed a regional instance in Switzerland
-        to support a new Nuance Management Server environment.
+        Independently designed an AI-assisted performance testing
+        workflow using GitHub Copilot custom skills and instructions.
+        Integrated Azure Load Testing APIs, service logs, and
+        Cosmos DB metrics to automate test execution and generate
+        consolidated performance analysis reports through natural
+        language prompts. Integrated automated regression testing
+        into CI/CD pipelines with performance baselines and
+        deployment gates.
+    }
+
+    \resumeBullet{
+        Assumed ownership of a large, unfamiliar application and
+        its supporting Azure infrastructure to establish a
+        regional deployment in Switzerland. Analyzed existing
+        infrastructure-as-code templates, documentation, and
+        cloud resources to identify missing components, determine
+        deployment dependencies, and configure application
+        services, networking, identity, and supporting resources
+        to deliver a fully operational environment.
     }
 
     \resumeBullet{
         Participate in production on-call rotation, investigating
         and resolving incidents, monitoring service health, and
         coordinating with partner engineering teams.
-    }
-
-    \resumeBullet{
-        Independently designed and implemented an agentic performance
-        testing workflow using GitHub Copilot custom skills and
-        instructions. Integrated Azure Load Testing APIs, service
-        logs, and Cosmos DB metrics to automate test execution and
-        generate consolidated performance analysis reports through
-        natural language prompts.
-    }
-
-    \resumeBullet{
-        Integrated automated performance regression testing into
-        CI/CD pipelines using Azure Load Testing, establishing
-        performance baselines and deployment gates to identify
-        degradation before release.
-    }
-
-    \resumeBullet{
-        Designed persistent conversation management, including
-        thread organization and association with EHR-derived patient
-        lists, maintaining clinical context across LLM interactions.
     }
 
 \end{itemize}
@@ -154,8 +161,8 @@ automate technical processes.
 
     \resumeBullet{
         Contributed to modernizing the Nuance administration portal,
-        migrating a legacy JavaScript application to TypeScript and
-        React.
+        migrating a legacy JavaScript application to a TypeScript
+        and React architecture.
     }
 
     \resumeBullet{
@@ -167,8 +174,7 @@ automate technical processes.
     \resumeBullet{
         Improved engineering infrastructure across multiple
         repositories through CI/CD automation, functional testing,
-        vulnerability scanning, and automated dependency
-        management.
+        vulnerability scanning, and automated dependency management.
     }
 
 \end{itemize}
@@ -176,17 +182,28 @@ automate technical processes.
 % ---------- Skills ----------
 \section{Technical Skills}
 
-\textbf{Cloud \& Integration:} Azure, Azure OpenAI, Cosmos DB, App Service,
-Functions, Service Bus, Blob Storage, Communication Services, Microsoft Entra
-ID, Power BI, REST APIs \\
-\textbf{Languages:} C\#, TypeScript, JavaScript, Python, Java, Bash \\
-\textbf{Backend:} .NET, ASP.NET Core, Node.js \\
-\textbf{AI \& Automation:} Azure OpenAI, GitHub Copilot, AI Coding Agents,
-Agentic Workflows, LLM Tool Integration \\
-\textbf{Troubleshooting \& Quality:} Production Diagnostics, Log Analysis,
-Azure Load Testing, CI/CD, Jest, Playwright \\
-\textbf{Frontend:} React, Zustand, React Query, Fluent UI, Vite, Webpack
+\begingroup
+\setlength{\parskip}{0pt}
+\setlength{\baselineskip}{10pt}
 
+\textbf{Cloud \& Integration:} Microsoft Azure, Azure OpenAI,
+Cosmos DB, App Service, Functions, Service Bus, Blob Storage,
+Communication Services, Microsoft Entra ID, Microsoft Graph,
+REST APIs, FHIR \\[-2pt]
+
+\textbf{AI \& Automation:} Generative AI, LLM Tool Integration,
+GitHub Copilot, AI Coding Agents, Agentic Workflows \\[-2pt]
+
+\textbf{Enterprise Solutions:} Enterprise Application Integration,
+API Design, Distributed Systems, Infrastructure as Code,
+Production Diagnostics, Technical Troubleshooting,
+Performance Engineering \\[-2pt]
+
+\textbf{Development \& Tools:} C\#, TypeScript, JavaScript, Python,
+Java, .NET, ASP.NET Core, Node.js, React, CI/CD, Azure Load Testing,
+Jest, Playwright, GitHub Actions
+
+\endgroup
 % ---------- Education ----------
 \section{Education}
 
